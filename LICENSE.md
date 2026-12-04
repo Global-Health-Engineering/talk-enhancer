@@ -2,7 +2,7 @@
 
 The slides, the outline and the text in this repository are shared under the Creative Commons Attribution 4.0 International licence (CC BY 4.0): <https://creativecommons.org/licenses/by/4.0/>.
 
-Cite as: Schöbitz, L. (2026). Teaching Git, GitHub, and AI coding agents to researchers who do not come from IT. EnhanceR Symposium 2026.
+Cite as: Schöbitz, L. (2026). Teaching Git, GitHub, and AI coding agents to researchers who do not come from IT. EnhanceR Symposium 2026. Zenodo. <https://doi.org/10.5281/zenodo.24844567>
 
 ## Material by others
 

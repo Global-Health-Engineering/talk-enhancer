@@ -10,6 +10,11 @@ Accepted on 28 October 2026 for the Show-and-Tell session: 20 minutes of talk an
 
 EnhanceR Symposium 2026, "AI in Scientific Coding Workflows". Monday 30 November 2026, Paul Scherrer Institute, Villigen, Auditorium WHGA/001. Website: <https://symposium.enhancer.ch/>.
 
+## Slides
+
+- **Slides on Zenodo:** <https://doi.org/10.5281/zenodo.24844567>, the deck as presented on 30 November 2026, as a PDF and as a self-contained HTML file.
+- **Slides in the browser:** <https://ghe-open.ch/slides/enhancer-2026.html>
+
 ## Abstract
 
 Global Health Engineering (GHE) is an interdisciplinary research group of 15 people at ETH Zurich. We work with partners in resource-constrained countries, and most of us come from disciplines with little computing tradition. Digital skills in our sector are low, and it shows in the output. Little data is published following FAIR sharing principles, and almost no work is computationally reproducible. GHE responded by hiring an Open Science Specialist who comes from research in the sector rather than from IT. I am that specialist, and I am not a research IT expert.
@@ -28,3 +33,4 @@ For years we battled to establish our coding, data, and writing workflows on Git
 - `slides/img/`: photos of post-it notes from the feedback round of that workshop. The drawings in the deck are built by `slides/img/make_drawings.js` (needs the npm package roughjs).
 - `slides/references.bib`: the references cited in the deck.
 - `AI-USE.md`: the declaration of AI use for this talk.
+- `zenodo/`: the metadata of the Zenodo record and the script that created it.
