@@ -8,3 +8,6 @@ export/
 slides/deck.html
 slides/deck.pdf
 slides/deck_files/
+
+# Files uploaded to Zenodo, rebuilt from the sources
+zenodo/files/

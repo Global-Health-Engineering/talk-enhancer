@@ -1,0 +1,115 @@
+{
+  "_files": [
+    "files/2026-11-30-enhancer-2026-talk-teaching-git-github-ai-coding-agents.pdf",
+    "files/2026-11-30-enhancer-2026-talk-teaching-git-github-ai-coding-agents.html"
+  ],
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "resource_type": {
+      "id": "presentation"
+    },
+    "title": "Teaching Git, GitHub, and AI coding agents to researchers who do not come from IT",
+    "publication_date": "2026-11-30",
+    "publisher": "Zenodo",
+    "languages": [
+      {
+        "id": "eng"
+      }
+    ],
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Lars",
+          "family_name": "Schöbitz",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0000-0003-2196-5015"
+            }
+          ]
+        },
+        "affiliations": [
+          {
+            "name": "Global Health Engineering, ETH Zurich"
+          }
+        ]
+      }
+    ],
+    "description": "<p>Slides of a 20 minute talk in the Show &amp; Tell sessions of the EnhanceR Symposium 2026, \"AI in Scientific Coding Workflows\", as presented on 30 November 2026 at the Paul Scherrer Institute in Villigen. The talk was given twice, in session 1 and in session 3. The record holds the slides as a PDF and as a self-contained HTML file that opens in a web browser and includes the speaker notes.</p><p><strong>Abstract</strong></p><p>Global Health Engineering (GHE) is an interdisciplinary research group of 15 people at ETH Zurich. We work with partners in resource-constrained countries, and most of us come from disciplines with little computing tradition. Digital skills in our sector are low, and it shows in the output. Little data is published following FAIR sharing principles, and almost no work is computationally reproducible. GHE responded by hiring an Open Science Specialist who comes from research in the sector rather than from IT. I am that specialist, and I am not a research IT expert.</p><p>The talk makes that missing expertise its starting point. Experts carry mental models they no longer notice, e.g., an expert treats reading an error message as a normal step, while a novice reads it as proof they did something wrong. Material built on expert mental models fails novices, who often stay quiet because they fear being judged for how they use technology. I will show how we design against that fear in our two-part workshop series, Agents for Scientists. The foundation workshop, Git &amp; GitHub for Scientists, teaches seven Git commands, the branch-and-PR cycle, and GitHub Issues and Project boards through participatory live coding, and spends explicit time on the aspects where beginners give up: authentication, merge conflicts, and committing on the wrong branch. The follow-up workshop, Agentic Coding for Collaboration and Scientific Work, teaches risk assessment, the handling of personal and sensitive data, and working with Claude Code as a versioned, reviewable collaborator. The foundation workshop materials are published as Open Educational Resources and will continue to evolve with each iteration.</p><p>For years we battled to establish our coding, data, and writing workflows on Git version control, and the struggle was rooted in our non-IT backgrounds. AI tools, and coding agents in particular, have lowered that barrier, and we are using the gain to invest further in rigorous, transparent, and reproducible research. We teach Git first because version control makes agent use traceable and disclosable, and that record is what lets a novice work with an agent confidently. I will close with what our non-restrictive approach to agent access has changed in the group, and with the blind spots I would ask this expert audience to check for in their own teaching material.</p><p><strong>Licence and AI use</strong></p><p>The deck is shared under CC BY 4.0, except the two slides on motivation (\"What motivates adults to learn\", \"What takes motivation away\"), which adapt slides by Greg Wilson for Teaching Tech Together and stay under CC BY-SA. The declaration of AI use for this talk is in the file AI-USE.md of the source repository.</p>",
+    "subjects": [
+      {
+        "subject": "Git"
+      },
+      {
+        "subject": "GitHub"
+      },
+      {
+        "subject": "coding agents"
+      },
+      {
+        "subject": "teaching"
+      },
+      {
+        "subject": "novices"
+      },
+      {
+        "subject": "open educational resources"
+      },
+      {
+        "subject": "research software engineering"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/Global-Health-Engineering/talk-enhancer/tree/v1.0.1",
+        "scheme": "url",
+        "relation_type": {
+          "id": "isderivedfrom"
+        }
+      },
+      {
+        "identifier": "https://ghe-open.ch/slides/enhancer-2026.html",
+        "scheme": "url",
+        "relation_type": {
+          "id": "isvariantformof"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.21703566",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "references"
+        }
+      },
+      {
+        "identifier": "10.5281/zenodo.24777544",
+        "scheme": "doi",
+        "relation_type": {
+          "id": "references"
+        }
+      }
+    ],
+    "version": "v1.0.1"
+  },
+  "custom_fields": {
+    "meeting:meeting": {
+      "title": "EnhanceR Symposium 2026",
+      "dates": "30 November 2026",
+      "place": "Paul Scherrer Institute, Villigen, Switzerland",
+      "url": "https://symposium.enhancer.ch/",
+      "session": "Show & Tell"
+    }
+  }
+}
